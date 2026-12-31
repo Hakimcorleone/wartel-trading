@@ -1,8 +1,8 @@
-import { HomeView } from "@/views/home";
+import { ComingSoonView } from "@/views/coming-soon";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata("ms", "home");
 
 export default function Page() {
-  return <HomeView locale="ms" />;
+  return <ComingSoonView locale="ms" />;
 }

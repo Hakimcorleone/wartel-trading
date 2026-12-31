@@ -1,8 +1,8 @@
-import { AiView } from "@/views/ai";
+import { ComingSoonView } from "@/views/coming-soon";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata("en", "ai");
 
 export default function Page() {
-  return <AiView locale="en" />;
+  return <ComingSoonView locale="en" />;
 }
